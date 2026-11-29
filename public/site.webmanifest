@@ -1,0 +1,16 @@
+{
+  "name": "Tomo — Coffee Brunch Bakery",
+  "short_name": "Tomo",
+  "description": "Tomo Coffee, Brunch & Bakery à Hydra, Alger. Café de spécialité, brunch et pâtisseries faits maison.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF7F0",
+  "theme_color": "#331F12",
+  "icons": [
+    {
+      "src": "/images/tomo/logo-original.jpg",
+      "sizes": "432x432",
+      "type": "image/jpeg"
+    }
+  ]
+}

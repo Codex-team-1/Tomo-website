@@ -1,0 +1,94 @@
+:root {
+  /* Light Theme — derived from the Tomo logo & warm neutrals */
+  --color-bg-rgb: 251 247 240;
+  --color-surface-rgb: 244 235 221;
+  --color-card-rgb: 244 235 221;
+  --color-primary-rgb: 51 31 18;
+  --color-on-primary-rgb: 251 247 240;
+  --color-accent-rgb: 154 98 50;
+  --color-on-accent-rgb: 251 247 240;
+  --color-text-secondary-rgb: 107 74 54;
+  --color-border-rgb: 231 216 195;
+  --color-disabled-rgb: 211 189 161;
+  --color-decor-rgb: 184 152 122;
+
+  --color-bg: #FBF7F0;
+  --color-surface: #F4EBDD;
+  --color-card: #F4EBDD;
+  --color-primary: #331F12;
+  --color-on-primary: #FBF7F0;
+  --color-accent: #9A6232;
+  --color-on-accent: #FBF7F0;
+  --color-text-secondary: #6B4A36;
+  --color-border: #E7D8C3;
+  --color-disabled: #D3BDA1;
+  --color-decor: #B8987A;
+
+  /* Semantic hues & soft alert tints */
+  --color-success-rgb: 86 107 71;
+  --color-warning-rgb: 143 100 20;
+  --color-error-rgb: 155 59 46;
+  --color-info-rgb: 79 102 114;
+
+  --color-success: #566B47;
+  --color-success-tint: #E7ECE3;
+  --color-warning: #8F6414;
+  --color-warning-tint: #F3EBD8;
+  --color-error: #9B3B2E;
+  --color-error-tint: #F3E1DF;
+  --color-info: #4F6672;
+  --color-info-tint: #E4EAED;
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-base: 220ms;
+  --duration-slow: 360ms;
+  --ease-tomo: cubic-bezier(0.22, 0.61, 0.36, 1);
+
+  /* Radii */
+  --radius-input: 8px;
+  --radius-card: 16px;
+  --radius-sheet: 24px;
+  --radius-blob: 32px 12px 32px 12px;
+  --radius-pill: 9999px;
+
+  /* Shadows (cocoa-tinted) */
+  --shadow-sm: 0 2px 8px rgba(51, 31, 18, 0.08);
+  --shadow-md: 0 8px 24px rgba(51, 31, 18, 0.12);
+  --shadow-lg: 0 16px 48px rgba(51, 31, 18, 0.16);
+}
+
+.dark {
+  --color-bg-rgb: 36 21 9;
+  --color-surface-rgb: 51 31 18;
+  --color-card-rgb: 61 37 23;
+  --color-primary-rgb: 251 247 240;
+  --color-on-primary-rgb: 36 21 9;
+  --color-accent-rgb: 217 165 107;
+  --color-on-accent-rgb: 36 21 9;
+  --color-text-secondary-rgb: 231 216 195;
+  --color-border-rgb: 78 51 34;
+  --color-disabled-rgb: 78 51 34;
+  --color-decor-rgb: 154 98 50;
+
+  --color-bg: #241509;
+  --color-surface: #331F12;
+  --color-card: #3D2517;
+  --color-primary: #FBF7F0;
+  --color-on-primary: #241509;
+  --color-accent: #D9A56B;
+  --color-on-accent: #241509;
+  --color-text-secondary: #E7D8C3;
+  --color-border: #4E3322;
+  --color-disabled: #4E3322;
+  --color-decor: #9A6232;
+
+  --color-success-tint: rgba(86, 107, 71, 0.24);
+  --color-warning-tint: rgba(143, 100, 20, 0.24);
+  --color-error-tint: rgba(155, 59, 46, 0.24);
+  --color-info-tint: rgba(79, 102, 114, 0.24);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.44);
+}

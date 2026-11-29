@@ -1,0 +1,146 @@
+{
+  "brand": {
+    "name": "Tomo",
+    "tagline": "Coffee Brunch Bakery",
+    "location": "Hydra, Alger",
+    "demoBadge": "Concept démo · Tarifs & horaires indicatifs"
+  },
+  "common": {
+    "loading": "Chargement…",
+    "close": "Fermer",
+    "emptyTitle": "Rien ici pour l'instant",
+    "emptySubtitle": "Les pâtisseries du jour arrivent bientôt.",
+    "errorGeneric": "Une erreur est survenue. Veuillez réessayer.",
+    "themeLight": "Mode clair",
+    "themeDark": "Mode sombre",
+    "languageLabel": "Changer de langue",
+    "skipToContent": "Aller au contenu principal"
+  },
+  "nav": {
+    "home": "Accueil",
+    "menu": "Menu",
+    "contact": "Contact",
+    "mainNavLabel": "Navigation principale",
+    "mobileNavLabel": "Navigation mobile"
+  },
+  "tags": {
+    "homemade": "Fait maison",
+    "new": "Nouveau",
+    "vegetarian": "Végétarien"
+  },
+  "menu": {
+    "eyebrow": "LA CARTE",
+    "title": "Brunch, pâtisseries & café",
+    "subtitle": "Préparés chaque matin à Hydra. Les tarifs affichés sont indicatifs (site démo).",
+    "categoriesAria": "Catégories du menu",
+    "filtersAria": "Filtres alimentaires et nouveautés",
+    "categories": {
+      "all": "Tout",
+      "brunch": "Brunch",
+      "bakery": "Bakery",
+      "drinks": "Boissons"
+    },
+    "tableBannerLead": "Table {{table}}.",
+    "tableBannerBody": "Bienvenue chez Tomo ! Parcourez la carte depuis votre table.",
+    "inspectItemAria": "Voir les détails de {{name}}",
+    "ingredientsLabel": "Ingrédients & notes",
+    "shareItem": "Partager ce plat",
+    "linkCopied": "Lien du plat copié !",
+    "askWhatsApp": "Demander sur WhatsApp",
+    "whatsappItemPrefill": "Bonjour Tomo ! Je souhaiterais des informations à propos de « {{name}} ».",
+    "resetFilters": "Réinitialiser les filtres",
+    "shareHint": "Chaque plat a son lien à partager :"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "HYDRA · ALGER",
+      "imageAlt": "Table de brunch et pâtisseries maison chez Tomo à Hydra",
+      "headline": "Tout est fait maison, au cœur de Hydra.",
+      "subline": "Café de spécialité, brunch généreux et pâtisseries préparés chaque matin au 18 Rue de Savoie.",
+      "pillars": {
+        "coffee": "Café de spécialité",
+        "brunch": "Brunch maison",
+        "bakery": "Pâtisseries du jour"
+      },
+      "ctaPrimary": "Voir le menu",
+      "ctaSecondary": "Nous trouver"
+    },
+    "featured": {
+      "eyebrow": "À LA CARTE",
+      "title": "Nos signatures du moment",
+      "prev": "Plat précédent",
+      "next": "Plat suivant",
+      "seeAll": "Tout le menu"
+    },
+    "privateEvents": {
+      "eyebrow": "ÉVÉNEMENTS & COFFRETS",
+      "title": "Événements privés & coffrets cadeaux",
+      "desc": "Brunch boxes pour vos équipes, coffrets pâtisseries ou moments privés à Hydra : écrivez-nous directement sur WhatsApp pour en discuter.",
+      "highlights": {
+        "boxes": {
+          "title": "Brunch boxes",
+          "sub": "Bureaux & réunions"
+        },
+        "gifting": {
+          "title": "Coffrets cadeaux",
+          "sub": "Pâtisseries maison"
+        },
+        "gatherings": {
+          "title": "Moments privés",
+          "sub": "Accueil à Hydra"
+        }
+      },
+      "cta": "Discuter sur WhatsApp",
+      "whatsappPrefill": "Bonjour Tomo ! Je souhaite vous écrire au sujet d'un événement privé ou d'un coffret cadeau."
+    },
+    "gallery": {
+      "eyebrow": "INSTAGRAM",
+      "openPhoto": "Agrandir la photo : {{alt}}",
+      "followCta": "Suivre sur Instagram",
+      "feedNote": "Instantés de la maison Tomo à Hydra."
+    },
+    "story": {
+      "eyebrow": "NOTRE HISTOIRE",
+      "title": "Fait maison, dans un cadre doux.",
+      "paragraph": "Tomo a ouvert à Hydra en décembre 2025 : un décor soigné, une ambiance cosy et tout fait maison.",
+      "founderAlt": "Intérieur chaleureux et miroir organique de Tomo à Hydra",
+      "founderName": "Tomo Hydra",
+      "founderRole": "Coffee · Brunch · Bakery",
+      "founderQuote": "« Chaque matin, on prépare peu de choses, mais avec le temps qu'il faut. »"
+    },
+    "visit": {
+      "eyebrow": "NOUS TROUVER",
+      "title": "Passez nous voir",
+      "mapAria": "Ouvrir la localisation de Tomo à Hydra sur Google Maps"
+    }
+  },
+  "contact": {
+    "eyebrow": "CONTACT & ACCÈS",
+    "title": "Passer chez Tomo",
+    "subtitle": "Au cœur de Hydra, pour un café du matin, un brunch entre amis ou une pause sucrée.",
+    "whatsappCta": "Écrire sur WhatsApp",
+    "instagramCta": "Voir sur Instagram"
+  },
+  "footer": {
+    "about": "Un café-brunch chaleureux et artisanal au cœur de Hydra. Tout est préparé maison chaque matin.",
+    "visitTitle": "Nous trouver",
+    "hoursTitle": "Horaires (démo)",
+    "linksTitle": "Explorer",
+    "monThu": "Lun – Jeu",
+    "fri": "Vendredi",
+    "satSun": "Sam – Dim",
+    "ramadan": "Ramadan",
+    "call": "Appeler",
+    "directions": "Itinéraire",
+    "instagram": "Suivre sur Instagram",
+    "whatsappCta": "WhatsApp",
+    "whatsappAria": "Écrire à Tomo sur WhatsApp",
+    "demoConcept": "Concept démo · Présentation sans prise de commande en ligne.",
+    "copyright": "© 2026 Tomo Coffee Brunch Bakery · Tous droits réservés (concept démo)"
+  },
+  "pages": {
+    "homeTitle": "Café, Brunch & Bakery à Hydra",
+    "menuTitle": "La Carte",
+    "contactTitle": "Contact & Accès"
+  }
+}

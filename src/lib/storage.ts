@@ -1,0 +1,20 @@
+/**
+ * Safe wrappers over browser localStorage for strict privacy modes and embedded frames.
+ */
+export function readStorageItem(key: string): string | null {
+  if (typeof window === "undefined") return null;
+  try {
+    return window.localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+export function writeStorageItem(key: string, value: string): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(key, value);
+  } catch {
+    // Ignore storage quota or SecurityError in restricted contexts
+  }
+}

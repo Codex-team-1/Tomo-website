@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tomo — Coffee, Brunch & Bakery à Hydra, Alger. Café de spécialité, brunch et pâtisseries faits maison au 18 Rue de Savoie."
+    />
+    <meta property="og:site_name" content="Tomo — Coffee Brunch Bakery" />
+    <meta property="og:title" content="Tomo — Coffee Brunch Bakery · Hydra, Alger" />
+    <meta
+      property="og:description"
+      content="Découvrez Tomo à Hydra, Alger : café de spécialité, brunch généreux et pâtisseries faits maison."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_DZ" />
+    <meta property="og:locale:alternate" content="ar_DZ" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="/images/tomo/storefront.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tomo — Coffee Brunch Bakery · Hydra, Alger" />
+    <meta
+      name="twitter:description"
+      content="Café de spécialité, brunch et pâtisseries faits maison au 18 Rue de Savoie, Hydra, Alger."
+    />
+    <meta name="twitter:image" content="/images/tomo/storefront.jpg" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FBF7F0" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#241509" />
+    <link rel="icon" type="image/jpeg" href="/images/tomo/logo-original.jpg" />
+    <link rel="apple-touch-icon" href="/images/tomo/logo-original.jpg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("tomo-theme");
+          if (theme === "dark") document.documentElement.classList.add("dark");
+          var locale = localStorage.getItem("tomo-locale");
+          if (locale === "ar" || locale === "en" || locale === "fr") {
+            document.documentElement.lang = locale;
+            document.documentElement.dir = locale === "ar" ? "rtl" : "ltr";
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CafeOrCoffeeShop",
+        "name": "Tomo — Coffee Brunch Bakery",
+        "image": "/images/tomo/storefront.jpg",
+        "telephone": "+213555018356",
+        "servesCuisine": ["Specialty Coffee", "Brunch", "Bakery"],
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "18 Rue de Savoie",
+          "addressLocality": "Hydra",
+          "postalCode": "16000",
+          "addressRegion": "Algiers",
+          "addressCountry": "DZ"
+        },
+        "sameAs": ["https://www.instagram.com/tomo_coffee_brunch_bakery"]
+      }
+    </script>
+    <title>Tomo — Coffee Brunch Bakery · Hydra, Alger</title>
+  </head>
+  <body class="bg-bg text-primary antialiased selection:bg-accent/20 selection:text-primary">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
