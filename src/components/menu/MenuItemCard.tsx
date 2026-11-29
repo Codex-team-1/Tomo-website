@@ -1,7 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import { useTranslation } from "react-i18next";
-import { Badge, Card } from "@/components/ui";
+import { Badge, Card, SpotlightCard } from "@/components/ui";
 import { TomoImage } from "@/components/ui/tomo-image";
 import { getLocalizedText, type MenuItem } from "@/data/menu";
 import { formatPriceDA } from "@/lib/format";
@@ -28,7 +28,8 @@ export function MenuItemCard({ item, onSelect }: MenuItemCardProps) {
       transition={{ duration: TOMO_DURATION.base, ease: TOMO_EASE }}
       className="h-full"
     >
-      <Card radius="sheet" interactive className="h-full overflow-hidden p-3">
+      <SpotlightCard className="h-full">
+        <Card radius="sheet" interactive className="h-full overflow-hidden p-3">
         <button
           type="button"
           onClick={() => onSelect(item)}
@@ -82,6 +83,7 @@ export function MenuItemCard({ item, onSelect }: MenuItemCardProps) {
           </div>
         </button>
       </Card>
+      </SpotlightCard>
     </motion.div>
   );
 }

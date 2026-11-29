@@ -14,6 +14,7 @@ import {
   DialogDescription,
   DialogHeader,
   DialogTitle,
+  SpotlightCard,
 } from "@/components/ui";
 import { Reveal } from "@/components/ui/reveal";
 import { TomoImage } from "@/components/ui/tomo-image";
@@ -41,7 +42,7 @@ export function GallerySection() {
   };
 
   return (
-    <section className="container py-10 md:py-14">
+    <section id="gallery" className="container scroll-mt-24 py-10 md:py-14">
       <Reveal>
         <div className="mb-6 space-y-1.5">
           <p className="inline-flex items-center gap-1.5 text-label uppercase text-accent">
@@ -61,7 +62,7 @@ export function GallerySection() {
         </div>
       </Reveal>
 
-      {/* Asymmetric organic mosaic grid */}
+      {/* Asymmetric organic mosaic grid with staggered Blur-Fade reveal */}
       <div className="grid grid-cols-3 gap-3 md:grid-cols-4 md:gap-4">
         {GALLERY_PHOTOS.map((photo, index) => {
           const alt = getLocalizedText(photo.alt, locale);
@@ -76,38 +77,56 @@ export function GallerySection() {
                   : "rounded-card";
 
           return (
-            <button
+            <motion.div
               key={photo.id}
-              type="button"
-              onClick={() => setSelectedIndex(index)}
-              aria-label={t("home.gallery.openPhoto", { alt })}
-              className={cn(
-                "group relative overflow-hidden bg-surface shadow-cocoa-sm transition-shadow duration-base ease-tomo hover:shadow-cocoa-md",
-                "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg",
-                layoutClass
-              )}
+              initial={
+                prefersReducedMotion
+                  ? false
+                  : { opacity: 0, y: 12, filter: "blur(6px)" }
+              }
+              whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{
+                duration: TOMO_DURATION.slow,
+                delay: prefersReducedMotion ? 0 : Math.min(index * 0.045, 0.28),
+                ease: TOMO_EASE,
+              }}
+              className={layoutClass}
             >
-              <TomoImage
-                src={photo.src}
-                alt={alt}
-                width={photo.width}
-                height={photo.height}
-                sizes="(max-width: 768px) 33vw, 25vw"
-                className="aspect-square h-full w-full"
-                imgClassName="group-hover:scale-[1.04]"
-              />
-              <span
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 flex flex-col justify-between bg-espresso-950/0 p-3 opacity-0 transition-[background-color,opacity] duration-base ease-tomo group-hover:bg-espresso-950/35 group-hover:opacity-100"
-              >
-                <span className="ms-auto inline-flex h-9 w-9 items-center justify-center rounded-pill bg-bg/90 text-primary shadow-cocoa-sm">
-                  <Maximize2 className="h-4 w-4" strokeWidth={1.75} />
-                </span>
-                <span className="line-clamp-2 text-start text-caption font-medium text-cream-50">
-                  {caption}
-                </span>
-              </span>
-            </button>
+              <SpotlightCard className={cn("h-full w-full overflow-hidden", layoutClass)}>
+                <button
+                  type="button"
+                  onClick={() => setSelectedIndex(index)}
+                  aria-label={t("home.gallery.openPhoto", { alt })}
+                  className={cn(
+                    "group relative block h-full w-full overflow-hidden bg-surface shadow-cocoa-sm transition-shadow duration-base ease-tomo hover:shadow-cocoa-md",
+                    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg",
+                    layoutClass
+                  )}
+                >
+                  <TomoImage
+                    src={photo.src}
+                    alt={alt}
+                    width={photo.width}
+                    height={photo.height}
+                    sizes="(max-width: 768px) 33vw, 25vw"
+                    className="aspect-square h-full w-full"
+                    imgClassName="group-hover:scale-[1.04]"
+                  />
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 flex flex-col justify-between bg-gradient-to-t from-espresso-950/75 via-espresso-950/15 to-transparent p-3 opacity-0 transition-opacity duration-base ease-tomo group-hover:opacity-100"
+                  >
+                    <span className="ms-auto inline-flex h-9 w-9 items-center justify-center rounded-pill border border-border/40 bg-bg/90 text-primary shadow-cocoa-sm backdrop-blur-sm">
+                      <Maximize2 className="h-4 w-4" strokeWidth={1.75} />
+                    </span>
+                    <span className="line-clamp-2 translate-y-1 text-start text-caption font-medium text-cream-50 transition-transform duration-base ease-tomo group-hover:translate-y-0">
+                      {caption}
+                    </span>
+                  </span>
+                </button>
+              </SpotlightCard>
+            </motion.div>
           );
         })}
       </div>

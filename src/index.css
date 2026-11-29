@@ -105,6 +105,33 @@
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
+
+  /* Continuous horizontal café marquee ribbon */
+  .tomo-marquee {
+    animation: tomo-marquee 34s linear infinite;
+  }
+
+  /* Subtle warm shimmer sweep across primary pill buttons */
+  .tomo-shimmer-btn {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .tomo-shimmer-btn::after {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    left: -120%;
+    width: 65%;
+    pointer-events: none;
+    background: linear-gradient(
+      110deg,
+      transparent 0%,
+      rgb(var(--color-accent-rgb) / 0.28) 50%,
+      transparent 100%
+    );
+    animation: tomo-btn-sweep 4.5s ease-in-out infinite;
+  }
 }
 
 @keyframes tomo-shimmer {
@@ -113,6 +140,25 @@
   }
   100% {
     background-position: -200% 0;
+  }
+}
+
+@keyframes tomo-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes tomo-btn-sweep {
+  0%,
+  55% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(420%);
   }
 }
 
@@ -129,7 +175,9 @@
     transition-duration: 0.01ms !important;
   }
 
-  .skeleton-pulse {
+  .skeleton-pulse,
+  .tomo-marquee,
+  .tomo-shimmer-btn::after {
     animation: none;
   }
 }

@@ -19,6 +19,8 @@
   "nav": {
     "home": "Accueil",
     "menu": "Menu",
+    "story": "Histoire",
+    "events": "Événements",
     "contact": "Contact",
     "mainNavLabel": "Navigation principale",
     "mobileNavLabel": "Navigation mobile"
@@ -65,17 +67,27 @@
       "ctaPrimary": "Voir le menu",
       "ctaSecondary": "Nous trouver"
     },
+    "ticker": {
+      "coffee": "Café de spécialité",
+      "bakery": "Brioche maison",
+      "hydra": "Hydra, Alger",
+      "batch": "Petites fournées",
+      "matcha": "Matcha artisanal",
+      "gifting": "Coffrets sur mesure"
+    },
     "featured": {
       "eyebrow": "À LA CARTE",
       "title": "Nos signatures du moment",
       "prev": "Plat précédent",
       "next": "Plat suivant",
+      "goToSlide": "Afficher l'élément {{index}}",
       "seeAll": "Tout le menu"
     },
     "privateEvents": {
       "eyebrow": "ÉVÉNEMENTS & COFFRETS",
       "title": "Événements privés & coffrets cadeaux",
       "desc": "Brunch boxes pour vos équipes, coffrets pâtisseries ou moments privés à Hydra : écrivez-nous directement sur WhatsApp pour en discuter.",
+      "offersLabel": "Choisir un type de demande",
       "highlights": {
         "boxes": {
           "title": "Brunch boxes",
@@ -89,6 +101,11 @@
           "title": "Moments privés",
           "sub": "Accueil à Hydra"
         }
+      },
+      "prefills": {
+        "boxes": "Bonjour Tomo ! Je souhaite vous écrire au sujet des Brunch Boxes pour une équipe ou réunion.",
+        "gifting": "Bonjour Tomo ! Je souhaite vous écrire au sujet des coffrets cadeaux faits maison.",
+        "gatherings": "Bonjour Tomo ! Je souhaite vous écrire au sujet d'un moment privé chez Tomo à Hydra."
       },
       "cta": "Discuter sur WhatsApp",
       "whatsappPrefill": "Bonjour Tomo ! Je souhaite vous écrire au sujet d'un événement privé ou d'un coffret cadeau."
@@ -106,12 +123,37 @@
       "founderAlt": "Intérieur chaleureux et miroir organique de Tomo à Hydra",
       "founderName": "Tomo Hydra",
       "founderRole": "Coffee · Brunch · Bakery",
-      "founderQuote": "« Chaque matin, on prépare peu de choses, mais avec le temps qu'il faut. »"
+      "founderQuote": "« Chaque matin, on prépare peu de choses, mais avec le temps qu'il faut. »",
+      "chaptersLabel": "Chapitres de notre histoire",
+      "chapters": {
+        "place": {
+          "badge": "Déc. 2025",
+          "title": "Née à Hydra",
+          "detail": "Bois chaleureux, lumière douce et une adresse calme au cœur du 18 Rue de Savoie.",
+          "photoAlt": "Intérieur chaleureux et miroir organique de Tomo à Hydra"
+        },
+        "coffee": {
+          "badge": "Comptoir Café",
+          "title": "Préparé à la main",
+          "detail": "Café de spécialité et matcha onctueux préparés tasse après tasse pour prendre le temps.",
+          "photoAlt": "Comptoir café de spécialité chez Tomo à Hydra"
+        },
+        "bakery": {
+          "badge": "Dès 08h30",
+          "title": "Petites fournées",
+          "detail": "Pain perdu brioché, pâtisseries maison et assiettes préparées avec patience chaque matin.",
+          "photoAlt": "Table lumineuse près de la fenêtre chez Tomo à Hydra"
+        }
+      }
     },
     "visit": {
       "eyebrow": "NOUS TROUVER",
       "title": "Passez nous voir",
-      "mapAria": "Ouvrir la localisation de Tomo à Hydra sur Google Maps"
+      "mapAria": "Ouvrir la localisation de Tomo à Hydra sur Google Maps",
+      "copyAddress": "Copier l'adresse",
+      "addressCopied": "Adresse copiée !",
+      "phoneLabel": "Téléphone",
+      "todayBadge": "Aujourd'hui"
     }
   },
   "contact": {

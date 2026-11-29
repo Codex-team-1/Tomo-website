@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { FeaturedCarousel } from "@/components/home/FeaturedCarousel";
 import { GallerySection } from "@/components/home/GallerySection";
 import { HeroSection } from "@/components/home/HeroSection";
+import { KineticTicker } from "@/components/home/KineticTicker";
 import { PrivateEventsSection } from "@/components/home/PrivateEventsSection";
 import { StorySection } from "@/components/home/StorySection";
 import { VisitSection } from "@/components/home/VisitSection";
@@ -14,6 +15,7 @@ export default function HomePage() {
   return (
     <div className="pb-6">
       <HeroSection />
+      <KineticTicker />
       <FeaturedCarousel />
       <GallerySection />
       <div className="container">

@@ -6,5 +6,6 @@ export * from "./dialog";
 export * from "./empty-state";
 export * from "./sheet";
 export * from "./skeleton";
+export * from "./spotlight-card";
 export * from "./tabs";
 export * from "./toast";

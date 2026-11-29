@@ -38,7 +38,7 @@ export const DialogContent = React.forwardRef<
       <DialogPrimitive.Content
         ref={ref}
         className={cn(
-          "relative max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-sheet border border-border bg-bg p-6 text-primary shadow-cocoa-lg",
+          "no-scrollbar relative max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-sheet border border-border bg-bg p-5 text-primary shadow-cocoa-lg sm:p-6",
           "focus-visible:outline-none",
           className
         )}

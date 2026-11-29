@@ -24,7 +24,7 @@ export function Footer() {
   const whatsappHref = buildWhatsAppUrl(getDefaultWhatsAppGreeting(locale));
 
   return (
-    <footer className="border-t border-border bg-surface pb-24 pt-12 text-primary md:pb-12">
+    <footer className="relative z-10 border-t border-border bg-surface pb-24 pt-12 text-primary md:pb-12">
       <div className="container space-y-10">
         <div className="grid gap-8 md:grid-cols-12">
           {/* Brand with original Tomo logo & Demo Concept Note */}

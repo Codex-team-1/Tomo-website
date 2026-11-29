@@ -76,7 +76,7 @@ export function MenuItemDetailModal({
   };
 
   const innerContent = (
-    <div className="mt-4 space-y-5">
+    <div className="mt-3 space-y-4">
       <div className="relative overflow-hidden rounded-blob-card">
         <TomoImage
           src={item.image}
@@ -85,7 +85,7 @@ export function MenuItemDetailModal({
           height={item.height}
           sizes="(max-width: 768px) 100vw, 480px"
           priority
-          className="aspect-[4/3] w-full sm:aspect-[16/10]"
+          className="aspect-[16/10] w-full sm:aspect-[16/9]"
         />
       </div>
 
@@ -105,7 +105,7 @@ export function MenuItemDetailModal({
         </span>
       </div>
 
-      <div className="rounded-card border border-border bg-surface p-4">
+      <div className="rounded-card border border-border bg-surface p-3.5 sm:p-4">
         <p className="text-label uppercase text-accent">
           {t("menu.ingredientsLabel")}
         </p>

@@ -19,6 +19,8 @@
   "nav": {
     "home": "Home",
     "menu": "Menu",
+    "story": "Story",
+    "events": "Events",
     "contact": "Contact",
     "mainNavLabel": "Main navigation",
     "mobileNavLabel": "Mobile navigation"
@@ -65,17 +67,27 @@
       "ctaPrimary": "See the menu",
       "ctaSecondary": "Find us"
     },
+    "ticker": {
+      "coffee": "Specialty Coffee",
+      "bakery": "Homemade Brioche",
+      "hydra": "Hydra, Algiers",
+      "batch": "Small Morning Batches",
+      "matcha": "Artisan Matcha",
+      "gifting": "Custom Gift Boxes"
+    },
     "featured": {
       "eyebrow": "SIGNATURE PICKS",
       "title": "Fresh from the kitchen",
       "prev": "Previous item",
       "next": "Next item",
+      "goToSlide": "Show item {{index}}",
       "seeAll": "Full menu"
     },
     "privateEvents": {
       "eyebrow": "EVENTS & GIFTING",
       "title": "Private events & gifting",
       "desc": "Brunch boxes for your team, curated pastry boxes, or intimate gatherings in Hydra — message us on WhatsApp to plan together.",
+      "offersLabel": "Choose inquiry focus",
       "highlights": {
         "boxes": {
           "title": "Brunch boxes",
@@ -89,6 +101,11 @@
           "title": "Private moments",
           "sub": "Hosted in Hydra"
         }
+      },
+      "prefills": {
+        "boxes": "Hello Tomo! I would like to ask about Brunch Boxes for an office or meeting.",
+        "gifting": "Hello Tomo! I would like to ask about homemade Gift Boxes.",
+        "gatherings": "Hello Tomo! I would like to ask about hosting a Private Moment in Hydra."
       },
       "cta": "Message on WhatsApp",
       "whatsappPrefill": "Hello Tomo! I would like to ask about private events or gifting boxes."
@@ -106,12 +123,37 @@
       "founderAlt": "Warm interior and organic mirror at Tomo in Hydra",
       "founderName": "Tomo Hydra",
       "founderRole": "Coffee · Brunch · Bakery",
-      "founderQuote": "“Every morning we bake small batches, giving each recipe the time it deserves.”"
+      "founderQuote": "“Every morning we bake small batches, giving each recipe the time it deserves.”",
+      "chaptersLabel": "Story chapters",
+      "chapters": {
+        "place": {
+          "badge": "Dec 2025",
+          "title": "Born in Hydra",
+          "detail": "Warm wood textures, soft natural light, and a calm corner at 18 Rue de Savoie.",
+          "photoAlt": "Warm interior and organic mirror at Tomo in Hydra"
+        },
+        "coffee": {
+          "badge": "Espresso Bar",
+          "title": "Dialed by hand",
+          "detail": "Specialty coffee and velvety matcha poured cup by cup for unhurried mornings.",
+          "photoAlt": "Specialty coffee counter at Tomo in Hydra"
+        },
+        "bakery": {
+          "badge": "08:30 Daily",
+          "title": "Small batches",
+          "detail": "Golden brioche, warm bakes, and seasonal plates prepared fresh from scratch.",
+          "photoAlt": "Sunlit window seating at Tomo in Hydra"
+        }
+      }
     },
     "visit": {
       "eyebrow": "FIND US",
       "title": "Come say hello",
-      "mapAria": "Open Tomo Hydra location on Google Maps"
+      "mapAria": "Open Tomo Hydra location on Google Maps",
+      "copyAddress": "Copy address",
+      "addressCopied": "Address copied!",
+      "phoneLabel": "Phone",
+      "todayBadge": "Today"
     }
   },
   "contact": {

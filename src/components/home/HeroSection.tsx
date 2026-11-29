@@ -45,8 +45,9 @@ export function HeroSection() {
 
   return (
     <section
+      id="hero"
       ref={containerRef}
-      className="container pt-6 pb-14 md:pt-12 md:pb-24"
+      className="container scroll-mt-24 pt-6 pb-14 md:pt-12 md:pb-24"
     >
       <div className="grid items-center gap-10 md:grid-cols-12 md:gap-10">
         {/* Clean Modern Café-Brunch-Bakery Illustration */}

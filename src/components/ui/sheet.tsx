@@ -117,7 +117,7 @@ export const SheetContent = React.forwardRef<
             <X className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
           </DialogPrimitive.Close>
 
-          <div className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden">{children}</div>
+          <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto overflow-x-hidden">{children}</div>
         </motion.div>
       </DialogPrimitive.Content>
     </SheetPortal>

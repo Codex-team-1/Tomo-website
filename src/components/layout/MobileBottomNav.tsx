@@ -1,23 +1,36 @@
 import { Coffee, Home, MapPin } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import { useTranslation } from "react-i18next";
-import { NavLink, useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { TOMO_EASE } from "@/lib/motion";
+import { scrollToSection, useActiveSection } from "@/lib/scrollSpy";
 import { cn } from "@/lib/utils";
 
 const MOBILE_ITEMS = [
-  { to: "/", key: "nav.home", icon: Home, end: true },
-  { to: "/menu", key: "nav.menu", icon: Coffee },
-  { to: "/contact", key: "nav.contact", icon: MapPin },
+  { id: "home", to: "/", key: "nav.home", icon: Home },
+  { id: "menu", to: "/menu", key: "nav.menu", icon: Coffee },
+  { id: "contact", to: "/contact", key: "nav.contact", icon: MapPin },
 ] as const;
 
 /**
- * Sleek editorial mobile bottom tab bar (<768px) with top active line indicator.
+ * Sleek editorial mobile bottom tab bar (<768px) synced with active route & scroll section.
  */
 export function MobileBottomNav() {
   const { t } = useTranslation();
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
+  const activeSection = useActiveSection(pathname, hash);
   const prefersReducedMotion = useReducedMotion();
+
+  const isMobileItemActive = (id: "home" | "menu" | "contact"): boolean => {
+    if (pathname.startsWith("/menu")) return id === "menu";
+    if (pathname === "/contact") return id === "contact";
+    if (pathname === "/") {
+      if (activeSection === "featured") return id === "menu";
+      if (activeSection === "visit") return id === "contact";
+      return id === "home";
+    }
+    return false;
+  };
 
   return (
     <nav
@@ -27,16 +40,18 @@ export function MobileBottomNav() {
       <ul className="grid grid-cols-3">
         {MOBILE_ITEMS.map((item) => {
           const Icon = item.icon;
-          const isActive =
-            item.to === "/"
-              ? pathname === "/"
-              : pathname.startsWith(item.to);
+          const isActive = isMobileItemActive(item.id);
 
           return (
             <li key={item.to}>
-              <NavLink
+              <Link
                 to={item.to}
-                end={"end" in item ? item.end : false}
+                onClick={() => {
+                  if (item.id === "home" && pathname === "/") {
+                    scrollToSection("hero");
+                  }
+                }}
+                aria-current={isActive ? "location" : undefined}
                 className={cn(
                   "relative flex min-h-[58px] flex-col items-center justify-center gap-1 px-2 py-1.5 text-[12px] transition-colors duration-fast ease-tomo",
                   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent",
@@ -66,7 +81,7 @@ export function MobileBottomNav() {
                 <span className="max-w-full truncate leading-none">
                   {t(item.key)}
                 </span>
-              </NavLink>
+              </Link>
             </li>
           );
         })}
